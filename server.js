@@ -27,7 +27,7 @@ const DB_PATH = process.env.DB_PATH || path.join(__dirname, 'data', 'ranking.db'
 const MAX_PLAYERS = parseInt(process.env.MAX_PLAYERS, 10) || 40;
 const CORS_ORIGIN = process.env.CORS_ORIGIN || '*';
 const TICK_HZ = 15;
-const LIMIT = 240; // o mapa vai de -236 a 236
+const LIMIT = 420; // o mapa vai de -386 a 386
 const BIKES = ['cg160', 'biz125', 'fazer250', 'twister', 'xre300', 'mt03', 'ninja400', 's1000rr', 'panigale'];
 const COLORS = 8;
 
@@ -328,3 +328,4 @@ function shutdown() {
 }
 process.on('SIGINT', shutdown);
 process.on('SIGTERM', shutdown);
+        
